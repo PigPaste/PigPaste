@@ -12,6 +12,11 @@ I'm a cybersecurity student with interests in network engineering, security oper
 
 - <b>Enterprise Cisco Network Lab</b>
   - [CCNA Mega Lab](https://github.com/PigPaste/CCNALab/)
+ 
+<h2>Coding Projects:</h2>
+
+- <b>Python</b>
+  - [Blackjack Game]()
 
 <h2>Certifications</h2>
 
@@ -25,6 +30,8 @@ I'm a cybersecurity student with interests in network engineering, security oper
 ](https://www.credly.com/badges/3df7ae5a-8b87-4dba-99c2-709086ee6b84/public_url)
 [<img width="90" height="90" alt="ccna" src="https://github.com/user-attachments/assets/66ac07fb-ba83-4a75-85e7-b2c94d18f202" />
 ](https://www.credly.com/badges/616a0181-ae37-4d0a-a136-bd28de761e5c/public_url)
+[<img width="90" height="90" alt="comptia-cysa-ce-certification" src="https://github.com/user-attachments/assets/42f581a9-f0b5-4a9d-a716-782f84e086f0" />
+](https://www.credly.com/badges/49066d89-b41b-48cf-b59a-48c561f6c735/public_url)
 
 
 <h2>Connect with me:</h2>
