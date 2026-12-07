@@ -16,7 +16,7 @@ I'm a cybersecurity student with interests in network engineering, security oper
 <h2>Coding Projects:</h2>
 
 - <b>Python</b>
-  - [Blackjack Game]()
+  - [Blackjack Game](https://github.com/PigPaste/Python-Blackjack-Game)
 
 <h2>Certifications</h2>
 
